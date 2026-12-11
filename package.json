@@ -1,5 +1,5 @@
 {
-  "name": "@itallstartedwithaidea/ad-creative-mcp",
+  "name": "@googleadsagent/ad-creative-mcp",
   "version": "1.0.0",
   "description": "Ad Creative MCP Server - Validate, resize, and optimize advertising creative assets across 50+ platforms using Cloudinary",
   "main": "src/index.js",
@@ -24,6 +24,10 @@
   ],
   "author": "It All Started With An Idea",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itallstartedwithaidea/ad-creative-mcp.git"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
     "cloudinary": "^2.5.0"

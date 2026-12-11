@@ -23,8 +23,8 @@ Add to `~/.cursor/mcp.json`:
 {
   "mcpServers": {
     "ad-creative": {
-      "command": "node",
-      "args": ["/path/to/creative-asset-validator/mcp-server/src/index.js"],
+      "command": "npx",
+      "args": ["-y", "@googleadsagent/ad-creative-mcp"],
       "env": {
         "CLOUDINARY_CLOUD_NAME": "your_cloud_name",
         "CLOUDINARY_API_KEY": "your_api_key",
@@ -43,8 +43,8 @@ Add to `claude_desktop_config.json`:
 {
   "mcpServers": {
     "ad-creative": {
-      "command": "node",
-      "args": ["/path/to/creative-asset-validator/mcp-server/src/index.js"],
+      "command": "npx",
+      "args": ["-y", "@googleadsagent/ad-creative-mcp"],
       "env": {
         "CLOUDINARY_CLOUD_NAME": "your_cloud_name",
         "CLOUDINARY_API_KEY": "your_api_key",
